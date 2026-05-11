@@ -76,8 +76,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=agrimk16&show_icons=true&theme=dark&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agrimk16&layout=compact&theme=dark&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=agrimk16&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agrimk16&layout=compact&theme=dark&hide_border=true&langs_count=8" height="160"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=agrimk16&theme=dark&hide_border=true" height="160"/>
 </p>
 
 ---
