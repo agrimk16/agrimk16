@@ -58,8 +58,6 @@
 | [✅ Data Governance & Quality](https://github.com/agrimk16/data-governance-quality-azure) | Reusable DQ framework with Great Expectations, quarantine pattern, and alerting | Great Expectations · Databricks · Delta Lake |
 | [🏥 Healthcare Analytics](https://github.com/agrimk16/synapse-healthcare-analytics-azure) | Star-schema data warehouse for healthcare analytics with row-level security | Synapse Analytics · ADF · SQL |
 
-> 📁 Also see the [full portfolio index](https://github.com/agrimk16/azure-data-engineering-portfolio) for architecture overview and cross-project patterns.
-
 ---
 
 ## ✍️ Latest Articles on Medium
